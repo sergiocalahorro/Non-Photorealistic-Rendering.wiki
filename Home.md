@@ -1,5 +1,5 @@
 # Demo
-
+## Tap the image to play a demo video on YouTube!
 <div align="center">
       <a href="https://www.youtube.com/watch?v=A_sSIA3_ZRk">
             <img 
