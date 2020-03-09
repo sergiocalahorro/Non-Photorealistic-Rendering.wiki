@@ -1,4 +1,4 @@
-## Tap the image below to watch a demo vidoe on YouTube!
+## Tap the image below to watch a demo video on YouTube!
 <div align="center">
       <a href="https://www.youtube.com/watch?v=A_sSIA3_ZRk">
             <img 
